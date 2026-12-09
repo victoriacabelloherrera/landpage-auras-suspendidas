@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Auras Suspendidas · Instalación inmersiva | Centro Cultural Recoleta</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@200;300;400&family=Manrope:wght@300;400;600&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header><div class="ancho">
+  <a href="#inicio" class="marca">Auras Suspendidas</a>
+  <nav><a href="#concepto">La obra</a><a href="#imagenes">Imágenes</a><a href="#simulador">Simulador 3D</a><a href="#publico-comercial">Público</a><a href="#visita">Visita</a></nav>
+  <a href="#visita" class="boton">Reservar entrada</a>
+</div></header>
+
+<section id="inicio">
+  <div class="capas" aria-hidden="true"><img src="img/imagen-01.jpg" class="on" alt=""><img src="img/imagen-08.jpg" class="" alt=""><img src="img/imagen-12.jpg" class="" alt=""><img src="img/imagen-11.jpg" class="" alt=""><img src="img/imagen-15.jpg" class="" alt=""><img src="img/imagen-13.jpg" class="" alt=""></div>
+  <canvas id="estelas" aria-hidden="true"></canvas>
+  <div class="ancho">
+    <h1>Auras<br>Suspendidas</h1>
+    <p>Una experiencia inmersiva donde la imagen abandona la pantalla para habitar el espacio. Proyecciones de luz fragmentada sobre telas translúcidas flotantes que mutan con cada paso del espectador.</p>
+    <div class="firma"><strong>Una obra de Víctor Cabello Herrera</strong><span>Técnico en Artes Multimediales y Electrónicas</span></div>
+    <div class="acciones"><a href="#simulador" class="boton">Explorar el simulador 3D</a><a href="#visita" class="boton linea">Agendar visita</a></div>
+  </div>
+</section>
+
+<section id="concepto"><div class="ancho">
+  <div class="dos">
+    <div>
+      <h2>Desarticular la pantalla como superficie fija</h2>
+      <p><strong>Auras Suspendidas</strong> transforma la sala en un entorno en penumbra donde la imagen abandona el plano rígido tradicional del museo. La luz se pliega, se filtra y se fragmenta en el aire.</p>
+      <p>La propuesta aborda la noción de <em>“aura”</em> como aquello que no puede ser retenido ni delimitado: una energía en constante desplazamiento en el umbral entre lo visible y lo invisible. Al caminar entre los telares, cada visitante recompone la obra desde su propia perspectiva corporal.</p>
+    </div>
+    <img src="img/imagen-15.jpg" class="halo" alt="Trazos de luz violeta y ámbar">
+  </div>
+  <div class="pilares">
+    <div style="--c:var(--violeta)"><h3>Inmersión corporal</h3><p>El espectador deja de ser observador pasivo. Su desplazamiento por la sala altera el ángulo de incidencia de la luz, deformando y multiplicando las proyecciones en tiempo real.</p></div>
+    <div style="--c:var(--ambar)"><h3>Arquitectura textil translúcida</h3><p>Capas paralelas de gasa teatral de 2 m de ancho con pliegues orgánicos y curvaturas, que generan profundidad volumétrica y veladuras luminosas.</p></div>
+    <div style="--c:var(--rojo)"><h3>Imagen en tránsito continuo</h3><p>Obra sin inicio ni cierre lineal, con 4 proyectores sincronizados y sonido envolvente. Cada visitante decide libremente su tiempo de contemplación.</p></div>
+  </div>
+</div></section>
+
+<section id="imagenes"><div class="ancho"><h2>La luz que se proyecta</h2><p>Estas son las imágenes que van a habitar los telares. Tocá cualquiera para verla en grande.</p></div>
+  <div class="mosaico"><button type="button" class="grande" aria-label="Ampliar imagen 1"><img src="img/imagen-08.jpg" class="" alt="Imagen proyectada 1"></button><button type="button" class="" aria-label="Ampliar imagen 2"><img src="img/imagen-01.jpg" class="" alt="Imagen proyectada 2"></button><button type="button" class="" aria-label="Ampliar imagen 3"><img src="img/imagen-02.jpg" class="" alt="Imagen proyectada 3"></button><button type="button" class="" aria-label="Ampliar imagen 4"><img src="img/imagen-03.jpg" class="" alt="Imagen proyectada 4"></button><button type="button" class="" aria-label="Ampliar imagen 5"><img src="img/imagen-04.jpg" class="" alt="Imagen proyectada 5"></button><button type="button" class="" aria-label="Ampliar imagen 6"><img src="img/imagen-05.jpg" class="" alt="Imagen proyectada 6"></button><button type="button" class="" aria-label="Ampliar imagen 7"><img src="img/imagen-06.jpg" class="" alt="Imagen proyectada 7"></button><button type="button" class="grande" aria-label="Ampliar imagen 8"><img src="img/imagen-11.jpg" class="" alt="Imagen proyectada 8"></button><button type="button" class="" aria-label="Ampliar imagen 9"><img src="img/imagen-07.jpg" class="" alt="Imagen proyectada 9"></button><button type="button" class="" aria-label="Ampliar imagen 10"><img src="img/imagen-09.jpg" class="" alt="Imagen proyectada 10"></button><button type="button" class="" aria-label="Ampliar imagen 11"><img src="img/imagen-10.jpg" class="" alt="Imagen proyectada 11"></button><button type="button" class="" aria-label="Ampliar imagen 12"><img src="img/imagen-13.jpg" class="" alt="Imagen proyectada 12"></button><button type="button" class="grande" aria-label="Ampliar imagen 13"><img src="img/imagen-12.jpg" class="" alt="Imagen proyectada 13"></button><button type="button" class="" aria-label="Ampliar imagen 14"><img src="img/imagen-14.jpg" class="" alt="Imagen proyectada 14"></button><button type="button" class="" aria-label="Ampliar imagen 15"><img src="img/imagen-15.jpg" class="" alt="Imagen proyectada 15"></button></div>
+</section>
+<dialog id="visor"><img alt="Imagen ampliada"></dialog>
+
+<section id="simulador"><div class="ancho">
+  <h2>Recorré la instalación en 3D</h2>
+  <p>Rotá la vista, activá las medidas, regulá la intensidad de los proyectores o cambiá la iluminación de sala.</p>
+  <div id="simulador-marco">
+  <div id="simulador-wrapper">
+        <!-- Panel UI exacto del simulador -->
+        <div id="ui">
+          <div class="obra-title">Instalación: Auras Suspendidas</div>
+
+          <details open>
+            <summary>Controles</summary>
+
+            <div class="config-content">
+              <p><b>Navegación:</b> Clic izq. (rotar) | Clic der. (arrastrar) | Rueda (zoom).</p>
+
+              <button id="toggleThemeBtn" class="sim-btn" type="button">Cambiar a Modo Claro</button>
+              <button id="toggleCotasBtn" class="sim-btn" type="button">Mostrar / Ocultar Medidas</button>
+
+              <div class="slider-container">
+                <label for="zoomSlider"><span>Zoom de Cámara:</span></label>
+                <input type="range" id="zoomSlider" min="3" max="32" step="0.1" value="16.4" />
+              </div>
+
+              <div class="slider-container">
+                <label for="lightSlider"><span>Intensidad Proyectores:</span></label>
+                <input type="range" id="lightSlider" min="0.1" max="5.0" step="0.1" value="1.0" />
+              </div>
+            </div>
+          </details>
+        </div>
+
+        <!-- Canvas Three.js -->
+        <div id="canvas-container"></div>
+      
+  </div></div>
+  <div class="nota"><span>Sala de 149,86 m² y 3,85 m de altura, telas a 0,35 m del piso. La proporción (10 × 15 m) y la puerta son aproximadas.</span><span>En el celular: un dedo para rotar, dos para acercar o desplazar.</span></div>
+</div></section>
+
+<div class="estela" style="background-image:url(img/imagen-11.jpg)" role="presentation"></div>
+
+<section id="publico-comercial"><div class="ancho dos">
+  <img src="img/imagen-08.jpg" class="halo" alt="Remolino de luz violeta">
+  <div>
+    <h2>Público</h2>
+    <p>Diseñada para el publico general  vinculadas a la cultura contemporánea.</p>
+    
+    <ul class="lista">
+      <li>Estudiantes y profesionales de diseño, artes visuales, multimedia y arquitectura.</li>
+      <li>Creadores de contenido digital, curadores emergentes y entusiastas de arte y tecnología.</li>
+      <li>Público general del circuito cultural de Recoleta y turismo cultural en CABA.</li>
+    </ul>
+  </div>
+</div></section>
+
+<section id="visita"><div class="ancho dos" style="align-items:start">
+  <div>
+    <h2>Información práctica</h2>
+    <p>La instalación se desarrolla en un espacio cerrado y climatizado. <strong>No se suspende por lluvia.</strong> Entrada libre y recorrido continuo.</p>
+    <div class="info">
+      <div><h3>Sede</h3><p>Centro Cultural Recoleta, Sala 3<br>Junín 1930, CABA</p></div>
+      <div><h3>Días y horarios</h3><p>Martes a viernes: 13:30 a 22:00<br>Sábados y domingos: 11:30 a 22:00<br>Lunes cerrado</p></div>
+      <div><h3>Cómo llegar</h3><p>Subte línea H: Facultad de Derecho o Las Heras.<br>Colectivos 10, 17, 37, 41, 59, 60, 62, 67, 92, 93, 102, 108 y 110.</p></div>
+    </div>
+  </div>
+  <div>
+    <h2>Reservá tu visita</h2>
+    <p style="margin-bottom:28px">Visitas guiadas, acreditación de prensa y propuestas de patrocinio o itinerancia.</p>
+            <form id="reservaForm">
+              <div class="campo">
+                <label for="nombreInput">
+                  Nombre y Apellido / Organización *
+                </label>
+                <input
+                  type="text"
+                  id="nombreInput"
+                  required
+                  placeholder="Ej. Sofía Martínez / Estudio Visual"
+                 
+                />
+              </div>
+
+              <div class="fila">
+                <div class="campo">
+                  <label for="emailInput">
+                    Correo Electrónico *
+                  </label>
+                  <input
+                    type="email"
+                    id="emailInput"
+                    required
+                    placeholder="nombre@dominio.com"
+                   
+                  />
+                </div>
+
+                <div class="campo">
+                  <label for="tipoInput">
+                    Tipo de Solicitud *
+                  </label>
+                  <select
+                    id="tipoInput"
+                   
+                  >
+                    <option value="Visita General">Visita General (Entrada Libre)</option>
+                    <option value="Visita Guiada / Grupos">Visita Guiada / Grupos Académicos</option>
+                    <option value="Acreditación Prensa">Acreditación Prensa & Difusión</option>
+                    <option value="Sponsor / Itinerancia">Sponsor / Programación & Itinerancia</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="fila">
+                <div class="campo">
+                  <label for="fechaInput">
+                    Fecha Estimada
+                  </label>
+                  <input
+                    type="date"
+                    id="fechaInput"
+                   
+                  />
+                </div>
+
+                <div class="campo">
+                  <label for="cantidadInput">
+                    Cantidad de Asistentes
+                  </label>
+                  <select
+                    id="cantidadInput"
+                   
+                  >
+                    <option value="1 persona">1 persona</option>
+                    <option value="2 personas">2 personas</option>
+                    <option value="3 a 5 personas">3 a 5 personas</option>
+                    <option value="Grupo / Delegación (+5)">Grupo / Delegación (+5)</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="campo">
+                <label for="mensajeInput">
+                  Notas o Consulta Comercial (Opcional)
+                </label>
+                <textarea
+                  id="mensajeInput"
+                  rows="2"
+                  placeholder="Comentarios sobre horarios, requerimientos de prensa o propuestas de patrocinio..."
+                 
+                ></textarea>
+              </div>
+
+              <button
+                type="submit" class="boton"
+               
+              >
+                Confirmar Reserva / Enviar Solicitud
+              </button>
+            </form>
+
+    <div id="confirmacionBox" class="hidden"><strong>Solicitud registrada</strong><p id="confirmacionTexto"></p><button id="cerrarConfirmacionBtn" type="button">Nueva reserva</button></div>
+  </div>
+</div></section>
+
+<div class="estela" style="background-image:url(img/imagen-12.jpg)" role="presentation"></div>
+
+<footer><div class="ancho">
+  <div><p class="marca" style="color:#fff">Auras Suspendidas</p><p>Dirección y producción general: <strong>Víctor Cabello Herrera</strong><br>UNA Artes Multimediales · Organización y Producción de Eventos · Cátedra Rizzi</p></div>
+  <div><p>Instagram y TikTok: @aurassuspendidas<br>Sede: info.ccr@buenosaires.gob.ar · +54 9 11 4803-1040</p></div>
+</div></footer>
+  <!-- LÓGICA DE INTERACCIÓN DE LANDING Y SIMULADOR 3D THREE.JS -->
+
+<script src="script.js"></script>
+</body>
+</html>
